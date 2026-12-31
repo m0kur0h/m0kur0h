@@ -11,8 +11,8 @@ mokuroh@github:~$ neofetch
     \  ---   )  )  )  /\ (     Disk:    1 TB NVMe SSD
      '._            .'  '.\    Display: 1920x1080 @ 180 Hz
         '-.,    ,.-'      ~    Shell:   PowerShell
-           |  /                AI:      Claude Code
-           `~'                 Lang:    C++20
+           |  /                AI:      Claude Code,OpenCode 
+           `~'                 Lang:    ?
                                From:    Japan
 
 mokuroh@github:~$ whoami
@@ -21,11 +21,7 @@ vibe coder
 
 mokuroh@github:~$ cat about.txt
 
-はじめまして、vibe coder の mokuroh です。
-AI と話しながら、C++ の Windows アプリを作っています。
-
-Hi, I'm mokuroh, a vibe coder.
-I build Windows apps in C++ by talking with AI.
+vibe coderです。
 
 mokuroh@github:~$ ls projects/
 
