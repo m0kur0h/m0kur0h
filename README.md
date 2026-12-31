@@ -9,7 +9,7 @@ mokuroh@github:~$ neofetch
      "#### '########o.              GPU:     NVIDIA GeForce RTX 5070 (12 GB)
       ####o '#########o.            RAM:     32 GB DDR5-5600 (2 x 16 GB)
       '####o. '"########o           Disk:    1 TB NVMe SSD
-        "####o.. '"""""'.#o.        Display: 1920x1080 @ 180 Hz
+        "####o.. '"""""'.#o.        Display: 1920x1080 @ 240 Hz
           '"######ooooo#####o.      Shell:   PowerShell
              "#  "#  '""######o.    AI:      Claude Code,OpenCode 
             .o# .o#      '"###"'    Lang:    ?
