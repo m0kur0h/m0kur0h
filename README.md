@@ -1,19 +1,19 @@
 ```console
 mokuroh@github:~$ neofetch
 
-                            mokuroh@github
-###########  ###########    --------------
-###########  ###########    Role:    Vibe Coder
-###########  ###########    OS:      Windows 11 Pro x86_64
-###########  ###########    CPU:     AMD Ryzen 7 9800X3D (8 cores / 16 threads)
-###########  ###########    GPU:     NVIDIA GeForce RTX 5070 (12 GB)
-                            RAM:     32 GB DDR5-5600 (2 x 16 GB)
-###########  ###########    Disk:    1 TB NVMe SSD
-###########  ###########    Display: 1920x1080 @ 180 Hz
-###########  ###########    Shell:   PowerShell
-###########  ###########    AI:      Claude Code,OpenCode 
-###########  ###########    Lang:    ?
-                            From:    Japan
+                               mokuroh@github
+           ,__                 --------------
+           |  `\               Role:    Vibe Coder
+       _.-'     '-._      _    OS:      Windows 11 Pro x86_64
+     .'             '.  .'/    CPU:     AMD Ryzen 7 9800X3D (8 cores / 16 threads)
+    /  (O)   )  )  )  \/ (     GPU:     NVIDIA GeForce RTX 5070 (12 GB)
+   <        )  )  )      (     RAM:     32 GB DDR5-5600 (2 x 16 GB)
+    \  ---   )  )  )  /\ (     Disk:    1 TB NVMe SSD
+     '._            .'  '.\    Display: 1920x1080 @ 180 Hz
+        '-.,    ,.-'      ~    Shell:   PowerShell
+           |  /                AI:      Claude Code
+           `~'                 Lang:    C++20
+                               From:    Japan
 
 mokuroh@github:~$ whoami
 
@@ -21,7 +21,11 @@ vibe coder
 
 mokuroh@github:~$ cat about.txt
 
-vibe coderです。
+はじめまして、vibe coder の mokuroh です。
+AI と話しながら、C++ の Windows アプリを作っています。
+
+Hi, I'm mokuroh, a vibe coder.
+I build Windows apps in C++ by talking with AI.
 
 mokuroh@github:~$ ls projects/
 
