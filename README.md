@@ -21,7 +21,7 @@ vibe coder
 
 mokuroh@github:~$ cat about.txt
 
-vibe coderです。
+コード書けません読めません。わかりません。
 
 mokuroh@github:~$ ls projects/
 
